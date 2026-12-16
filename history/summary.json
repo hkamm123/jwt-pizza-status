@@ -4,25 +4,27 @@
     "url": "https://pizza.echowebprogramming.click",
     "icon": "https://pizza.echowebprogramming.click/jwt-pizza-icon.png",
     "slug": "jwt-pizza",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 214,
     "timeDay": 299,
-    "timeWeek": 273,
-    "timeMonth": 214,
+    "timeWeek": 279,
+    "timeMonth": 212,
     "timeYear": 214,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-16": 0
+    }
   },
   {
     "name": "JWT Pizza Service",
     "url": "https://pizza-service.echowebprogramming.click",
     "icon": "https://pizza.echowebprogramming.click/jwt-pizza-icon.png",
     "slug": "jwt-pizza-service",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -30,8 +32,8 @@
     "uptimeYear": "100.00%",
     "time": 207,
     "timeDay": 288,
-    "timeWeek": 166,
-    "timeMonth": 193,
+    "timeWeek": 184,
+    "timeMonth": 189,
     "timeYear": 207,
     "dailyMinutesDown": {}
   }
