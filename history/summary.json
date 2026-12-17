@@ -5,18 +5,19 @@
     "icon": "https://pizza.echowebprogramming.click/jwt-pizza-icon.png",
     "slug": "jwt-pizza",
     "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "94.64%",
-    "uptimeWeek": "99.23%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "99.84%",
+    "uptime": "97.76%",
+    "uptimeDay": "21.01%",
+    "uptimeWeek": "88.72%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.76%",
     "time": 214,
-    "timeDay": 299,
+    "timeDay": 0,
     "timeWeek": 279,
     "timeMonth": 212,
     "timeYear": 214,
     "dailyMinutesDown": {
-      "2026-12-16": 77
+      "2026-12-17": 289,
+      "2026-12-16": 848
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://pizza.echowebprogramming.click/jwt-pizza-icon.png",
     "slug": "jwt-pizza-service",
     "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "94.67%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "99.85%",
+    "uptime": "97.76%",
+    "uptimeDay": "21.03%",
+    "uptimeWeek": "88.72%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.76%",
     "time": 207,
-    "timeDay": 288,
+    "timeDay": 0,
     "timeWeek": 184,
     "timeMonth": 189,
     "timeYear": 207,
     "dailyMinutesDown": {
-      "2026-12-16": 77
+      "2026-12-17": 289,
+      "2026-12-16": 848
     }
   }
 ]
